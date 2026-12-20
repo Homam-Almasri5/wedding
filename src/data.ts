@@ -1,55 +1,44 @@
 // ══════════════════════════════════
-// WEDDING DATA — Real invitation data
+// WEDDING DATA — Mohammad Ammar & Sham
+// Everything shown on the page comes from here.
 // ══════════════════════════════════
 
 export const weddingData = {
-  // ─── Names ───
-  groom: "عمار",
-  bride: "غزل",
-  groomTitle: "",
-  brideTitle: "",
-  groomFamily: "عمار",
-  brideFamily: "غزل",
+  // ─── The couple ───
+  groom: "محمد عمار",
+  groomTitle: "الدكتور",
+  bride: "شام",
+  brideTitle: "الآنسة",
+  monogram: { groom: "م", bride: "ش" },
 
-  // ─── Date & Time ───
-  date: "2026-07-05", // ISO format for countdown (Sunday)
-  dateDisplay: "٢٠٢٦.٧.٥",
-  dayName: "الأحد",
-  time: "7:00 مساءً",
+  // ─── The two families (each line is one row) ───
+  groomFamily: ["عائلة المرحوم الحاج الطيار", "عبد اللطيف العص"],
+  brideFamily: ["والسيد رائد ميقري"],
+  inviteLine: "يدعونكم لحضور حفل زفاف نجليهما",
 
+  // ─── Date & time ───
+  date: "2026-12-30T19:00:00", // local time, used by the countdown
+  dateParts: { day: "30", month: "12", year: "2026" },
+  dayName: "الأربعاء",
+  eventLine: "وذلك بمشيئة الله تعالى يوم الأربعاء",
+  time: "الساعة 7 مساءً",
+  calendar: { start: "20261230T190000", end: "20261230T230000" },
+
+  // ─── Venue ───
   venue: {
-    area: "",
-    name: "قصر الياسمين - كفربطنا",
-    mapQuery: "قصر الياسمين كفربطنا",
-    mapEmbed: "",
+    name: "صالة بلازا هول (Plaza Hall)",
+    note: "(ديونز بردى سابقاً)",
+    // Paste the Google Maps link of the hall here to show a "الموقع" button.
+    mapUrl: "",
   },
 
-  // ─── Opening Prayer ───
-  openingPrayer: "﴿ وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾",
-
-  // ─── Quote ───
-  quote: `"بقلوب يملؤها الفرح والامتنان، يسعدنا أن نشارككم أجمل أيام حياتنا، ونتشرف بحضوركم الكريم لتكتمل فرحتنا بوجودكم."`,
-
-  // ─── Invitation Text ───
-  invitationText: "نتشرف بدعوتكم لحفل زفاف آل زينو",
-
-  // ─── About the Day ───
+  // ─── Texts ───
+  openingVerse: "﴿ وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾",
   dayQuote: "في العمر أيامٌ يزينها السرور",
   dayQuote2: "وسرورُ هذا اليوم مُختلف",
-
-  // ─── Dua (Blessing) ───
+  attendanceText: "وبحضوركم تكتمل فرحتنا",
+  rsvpNote: "للاعتذار قبل تاريخ",
+  rsvpDate: "2026-12-21",
   dua: "بارك الله لهما وبارك عليهما وجمع بينهما في خير",
-
-  // ─── Attendance ───
-  attendanceText: "وبحضوركم يتم لنا الفرح والسرور",
-
-  // ─── Notes ───
-  kidsNote: "♡ جنة الاطفال منازلهم ♡",
-  rsvpNote: "الرجاء الاعتذار قبل أسبوع",
-
-  // ─── Event Details ───
-  eventDateLine: "وذلك بمشيئة الله تعالى يوم الأحد",
-
-  // ─── Closing ───
-  closingMessage: "اللهم طوق قلوبهم بالفرح والسعادة وتمم لهم حلو الايام",
+  closingMessage: "اللهم طوّق قلوبهم بالفرح والسعادة وتمّم لهم حلو الأيام",
 };
